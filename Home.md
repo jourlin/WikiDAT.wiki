@@ -34,7 +34,10 @@ The following steps install all software dependencies required for both data ext
       $ export PYTHONPATH=$PYTHONPATH:path/to/WikiDAT
 
     You can add this line to the end of your .bashrc file to make these changes permanent.
-
-    Then, change to the WikiDAT/wikidat directory. You should modify the default config.ini file to indicate a valid user and password to connect to your local database. Finally, to run the program execute the main.py file. This will run the whole process for the case of scowiki.
+    
+    In order to load the module named wikidat, you should launch:
+`           $ cd path/to/WikiDAT`
+    `WikiDAT$ python3 setup.py install`
+   Then, change to the WikiDAT/wikidat directory. You should modify the default config.ini file to indicate a valid user and password to connect to your local database. Finally, to run the program execute the main.py file. This will run the whole process for the case of scowiki.
 
       WikiDAT/wikidat$ python main.py
