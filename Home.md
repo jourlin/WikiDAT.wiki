@@ -9,17 +9,20 @@ The following steps install all software dependencies required for both data ext
 
     Install or update all Python dependencies listed above:
 
-      $ sudo pip install -U PyMySQL
-      $ sudo pip install -U lxml
-      $ sudo pip install -U requests
-      $ sudo pip install -U beautifulsoup4
-      $ sudo pip install -U configparser
-      $ sudo pip install -U pyzmq
-      $ sudo pip install -U ujson
+      $ sudo pip3 install -U PyMySQL
+      $ sudo pip3 install -U lxml
+      $ sudo pip3 install -U requests
+      $ sudo pip3 install -U beautifulsoup4
+      $ sudo pip3 install -U configparser
+      $ sudo pip3 install -U pyzmq
+      $ sudo pip3 install -U ujson
+      $ sudo pip3 install -U python-dateutil
 
     [Install 0MQ](http://zeromq.org/distro:debian) (ZeroMQ):
 
       $ sudo apt-get install libzmq3-dev
+      $ sudo apt-get install redis-server
+      $ sudo apt-get install p7zip-full
 
     Install R, then all required R packages:
 
